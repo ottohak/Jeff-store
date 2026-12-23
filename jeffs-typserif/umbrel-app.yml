@@ -4,7 +4,7 @@ name: Typserif
 tagline: Self-hosted collaborative Typst editor
 icon: https://sudotea.github.io/Typserif/assets/logo.png
 category: files
-version: "2.5.4"
+version: "2.5.5"
 port: 3000
 description: >-
   Typserif (formerly TypstDrive) is a self-hosted, collaborative web editor for
@@ -13,7 +13,8 @@ description: >-
 
 
   Includes a document drive, version history, templates, LaTeX support, WebDAV
-  access and scheduled backups to Nextcloud, WebDAV or S3.
+  access and scheduled backups to Nextcloud, WebDAV, S3 or a folder on this
+  server.
 
 
   Typserif is a community project, not affiliated with, endorsed by, or
@@ -21,11 +22,15 @@ description: >-
 developer: sudotea
 website: https://sudotea.github.io/Typserif/
 submitter: Jeff
-repo: https://github.com/sudotea/Typserif
-support: https://github.com/sudotea/Typserif/issues
+repo: https://github.com/ottohak/Typserif
+support: https://github.com/ottohak/Typserif/issues
 gallery: []
 releaseNotes: >-
-  First package: Typserif 2.5.4, pinned by image digest.
+  Test build 2.5.5 from ottohak/Typserif: installable PWA with its own icon and
+  standalone mode on phones, a reworked mobile layout that no longer scrolls
+  sideways, and a new backup target that writes the ZIP archive into a folder
+  on this server (default /data/backups, visible in Files under Apps, Typserif,
+  data, backups).
 dependencies: []
 path: ""
 defaultUsername: ""

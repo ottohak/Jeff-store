@@ -7,7 +7,7 @@ services:
       APP_PORT: 3000
 
   server:
-    image: ghcr.io/sudotea/typserif:2.5.4@sha256:027bb2edeb39947d1efa47a7a29d95af023175693b6f1e269d244118b4767c22
+    image: ghcr.io/ottohak/typserif:umbrel-test@sha256:327501798766fbe77ccb601d4bcf59b7dd25e8a9605e1f5aa48986c07f356388
     restart: on-failure
     stop_grace_period: 1m
     volumes:

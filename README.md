@@ -5,7 +5,7 @@ A private community app store for umbrelOS.
 ## Apps
 
 - **Typserif** (`jeffs-typserif`) – self-hosted collaborative Typst editor
-  (image `ghcr.io/sudotea/typserif:2.5.4`, pinned by digest).
+  (image `ghcr.io/ottohak/typserif:umbrel-test`, digest `sha256:327501…`, test build).
 
 ## Use it
 
@@ -17,7 +17,8 @@ A private community app store for umbrelOS.
 ## Notes
 
 - Typserif's data lives in the app's data folder (`data`), visible in umbrelOS
-  Files under Apps → Typserif → data.
+  Files under Apps → Typserif → data. Backups saved to "a folder on this
+  server" land in `data/backups` unless `BACKUP_DIR` says otherwise.
 - To use Typserif's WebDAV or the Desktop app from other devices, turn off
   **Require Umbrel login** for the Typserif app (app settings) – Typserif has
   its own accounts and sign-in.
