@@ -7,7 +7,7 @@ services:
       APP_PORT: 3000
 
   server:
-    image: ghcr.io/ottohak/typserif:umbrel-test@sha256:09e07f97cfee9adf4b26b51b620c9725c9dab5b85846d02a470b212696eedc14
+    image: ghcr.io/ottohak/typserif:umbrel-test@sha256:dc994ce094f9c7249085dd79fb8a6a310fed37396e729fb7b3390dcb20f9f692
     restart: on-failure
     stop_grace_period: 1m
     volumes:

@@ -4,7 +4,7 @@ name: Typserif
 tagline: Self-hosted collaborative Typst editor
 icon: https://sudotea.github.io/Typserif/assets/logo.png
 category: files
-version: "2.5.5"
+version: "2.5.6"
 port: 3000
 description: >-
   Typserif (formerly TypstDrive) is a self-hosted, collaborative web editor for
@@ -26,11 +26,11 @@ repo: https://github.com/ottohak/Typserif
 support: https://github.com/ottohak/Typserif/issues
 gallery: []
 releaseNotes: >-
-  Test build 2.5.5 from ottohak/Typserif: installable PWA with its own icon and
-  standalone mode on phones, a reworked mobile layout that no longer scrolls
-  sideways, and a new backup target that writes the ZIP archive into a folder
-  on this server (default /data/backups, visible in Files under Apps, Typserif,
-  data, backups).
+  Test build 2.5.6 from ottohak/Typserif: "Folder on this server" backups now
+  unpack the drive as plain files (Drive/... with .typ and .tex documents) and
+  replace them on every run, so the folder always shows the current state; new
+  hourly schedule; the bottom gap of the installed iOS app on launch is fixed.
+  Earlier: installable PWA, mobile layout, folder backups.
 dependencies: []
 path: ""
 defaultUsername: ""
