@@ -4,7 +4,7 @@ name: Typserif
 tagline: Self-hosted collaborative Typst editor
 icon: https://sudotea.github.io/Typserif/assets/logo.png
 category: files
-version: "2.5.7"
+version: "2.5.8"
 port: 3000
 description: >-
   Typserif (formerly TypstDrive) is a self-hosted, collaborative web editor for
@@ -26,11 +26,11 @@ repo: https://github.com/ottohak/Typserif
 support: https://github.com/ottohak/Typserif/issues
 gallery: []
 releaseNotes: >-
-  Test build 2.5.7 from ottohak/Typserif: on iPhone the installed app no longer
-  zooms in when tapping into the editor, the bottom gap can no longer come back
-  after zooming, and the editor top bar no longer sticks out past the right
-  edge of the screen. Earlier: mirror folder backups, hourly schedule, iOS
-  launch gap fix, installable PWA, mobile layout.
+  Test build 2.5.8 from ottohak/Typserif: in presentation mode the top controls
+  (timer, All slides, Exit) now sit below the iPhone status bar and the slide
+  toolbar above the home indicator, so they stay tappable; the slide overview
+  pads for notch and home indicator. Earlier: no zoom on editor focus, no
+  bottom gap after zooming, wrapping editor menus, mirror folder backups.
 dependencies: []
 path: ""
 defaultUsername: ""

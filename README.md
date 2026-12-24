@@ -5,7 +5,7 @@ A private community app store for umbrelOS.
 ## Apps
 
 - **Typserif** (`jeffs-typserif`) – self-hosted collaborative Typst editor
-  (image `ghcr.io/ottohak/typserif:umbrel-test`, digest `sha256:c80ae5c…094d1`, test build).
+  (image `ghcr.io/ottohak/typserif:umbrel-test`, digest `sha256:953bd47…d357`, test build).
 
 ## Use it
 
